@@ -1,0 +1,99 @@
+/* Global Background */
+.stApp {
+    background: linear-gradient(135deg, #1e1e2f 0%, #2a2a40 100%);
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Customize Input Fields */
+.stTextInput > div > div > input {
+    background-color: #3b3b55;
+    color: white;
+    border-radius: 10px;
+    border: 1px solid #5a5a7a;
+}
+
+/* Customize Selectbox/Multiselect */
+.stSelectbox > div > div > div, .stMultiSelect > div > div > div {
+    background-color: #3b3b55;
+    color: white;
+    border-radius: 10px;
+}
+
+/* Customize Button */
+.stButton > button {
+    background: linear-gradient(90deg, #ff8c00 0%, #ff0080 100%);
+    color: white;
+    border: none;
+    padding: 15px 24px;
+    border-radius: 15px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    height: 100%;
+    width: 100%;
+}
+
+.stButton > button:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 20px rgba(255, 140, 0, 0.5);
+    background: linear-gradient(90deg, #ff9d00 0%, #ff1a8c 100%);
+}
+
+/* Secondary Button Style (Optional Override if needed) */
+/* Streamlit doesn't strictly support secondary button classes easily without JS,
+   so we keep a unified premium style for main action cards. */
+
+/* Headers */
+h1, h2, h3 {
+    color: #ffd700 !important; /* Gold accent for headers */
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+/* Success Message */
+.stSuccess {
+    background-color: rgba(40, 167, 69, 0.2);
+    border: 1px solid #28a745;
+    color: #d4edda;
+}
+
+/* Home Page Hero */
+.hero-container {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: bold;
+    padding: 50px 20px;
+    background: rgba(255, 255, 255, 0.05); /* Glassmorphism light */
+    border-radius: 20px;
+    margin-top: 20px;
+    margin-bottom: 40px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    backdrop-filter: blur( 4px );
+    -webkit-backdrop-filter: blur( 4px );
+    border: 1px solid rgba( 255, 255, 255, 0.18 );
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 20px;
+    background: linear-gradient(to right, #ffd700, #ff8c00);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-subtitle {
+    font-size: 1.5rem;
+    text-align: center;
+    color: #e0e0e0;
+    margin-bottom: 40px;
+}
+
+/* Feature Cards Grid Gap */
+.stColumn {
+    padding-left: 10px;
+    padding-right: 10px;
+}

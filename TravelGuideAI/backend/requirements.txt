@@ -1,0 +1,12 @@
+streamlit
+transformers
+torch
+python-dotenv
+sentencepiece
+pymongo
+bcrypt
+openrouteservice
+folium
+streamlit-folium
+
+roboflow
